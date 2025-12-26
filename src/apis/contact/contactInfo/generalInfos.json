@@ -1,0 +1,42 @@
+[
+  {
+    "imgSrc": "images/contact/contact-info/email-icon.png",
+    "heading": "General Inquiries",
+    "title": "info@trueledgr.com"
+  },
+  {
+    "imgSrc": "images/contact/contact-info/hand-icon.png",
+    "heading": "Partnerships / CPA Collaboration",
+    "title": "partners@trueledgr.com"
+  },
+  {
+    "imgSrc": "images/contact/contact-info/location-icon.png",
+    "heading": "Our Offices",
+    "title": [
+      {
+        "flag": "images/contact/contact-info/india-flag.svg",
+        "country": "India",
+        "branches": [
+          {
+            "state": "Jaipur:",
+            "location": "The Elysiun, 506, Swage Farm Rd, Jaipur - 302019, Rajasthan"
+          },
+          {
+            "state": "Gurugram:",
+            "location": "B - 681, 2nd Floor, Sushant Lok-1, Sector - 43, Gurugram - 122022"
+          }
+        ]
+      },
+      {
+        "flag": "images/contact/contact-info/usa-flag.svg",
+        "country": "usa",
+        "branches": [
+          {
+            "state": "Florida:",
+            "location": "623 Edgebrook Lane, West Palm Beach, FL 33411, United States "
+          }
+        ]
+      }
+    ]
+  }
+]

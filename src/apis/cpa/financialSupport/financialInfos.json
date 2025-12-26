@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "/images/cpa/financial-support/icon-1.png",
+    "title": "Bookkeeping & Reconciliation",
+    "description": "Daily books, GL updates, bank recs, and month-end closes - accurate, organized, and always aligned with your CPA workflows."
+  },
+  {
+    "icon": "/images/cpa/financial-support/icon-2.png",
+    "title": "Sales Tax Filing Across States",
+    "description": "From identifying state tax obligations to filing accurate multi-state returns, we manage it all - on time, every time."
+  },
+  {
+    "icon": "/images/cpa/financial-support/icon-3.png",
+    "title": "Payroll Processing & Compliance",
+    "description": "We manage end-to-end payroll, filings, and audit readiness - delivering compliant accurate, on time & fully compliant with state and federal laws."
+  },
+  {
+    "icon": "/images/cpa/financial-support/icon-4.png",
+    "title": "1099 Form Filing & Compliance",
+    "description": "We track contractor payments, generate error-free 1099s, and e-file directly with the IRS - fast, accurate, and compliant."
+  },
+  {
+    "icon": "/images/cpa/financial-support/icon-5.png",
+    "title": "Audit-Ready Cleanup & Support",
+    "description": "We clean up books, prepare schedules, and compile reports - keeping your firm audit-ready without burdening your internal team."
+  },
+  {
+    "icon": "/images/cpa/financial-support/icon-6.png",
+    "title": "Advisory-Grade Management Reporting",
+    "description": "We build budgeting forecasts, cash flow reports, P&Ls, margin dashboards, and KPI trackers - so your firm delivers deeper advisory insights."
+  }
+]

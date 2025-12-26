@@ -1,0 +1,20 @@
+[
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/how-catchup-works/working-img-1.svg",
+		"noSrc": "/images/services/catchup-bookkeeping/how-catchup-works/1.png",
+		"title": "Discovery & Document Collection",
+		"description": "We start by understanding your current state, how far behind you are and what systems (if any) exist. Then we collect missing bank, credit card, and payment gateway statements."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/how-catchup-works/working-img-2.svg",
+		"noSrc": "/images/services/catchup-bookkeeping/how-catchup-works/2.png",
+		"title": "Cleanup, Categorisation & Reconciliation",
+		"description": "We manually enter and categorize transactions, correct past errors, and reconcile every account, including loans and payment processors, every month."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/how-catchup-works/working-img-3.svg",
+		"noSrc": "/images/services/catchup-bookkeeping/how-catchup-works/3.png",
+		"title": "Financial Reports & Final Handoff",
+		"description": "Once the books are clean, we generate a full set of P&L, Balance Sheet, and Cash Flow reports for each missing month, all CPA-ready and audit-proof."
+	}
+]

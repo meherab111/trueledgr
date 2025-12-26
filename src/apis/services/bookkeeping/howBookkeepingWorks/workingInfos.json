@@ -1,0 +1,20 @@
+[
+  {
+    "imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-1.svg",
+    "noSrc": "/images/services/bookkeeping/how-bookkeeping-works/1.png",
+    "title": "Seamless Onboarding",
+    "description": "We start with a quick call, connect tools like QuickBooks, Stripe, Gusto, or Zoho, and set up your books accurately, right from day one."
+  },
+  {
+    "imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-2.svg",
+    "noSrc": "/images/services/bookkeeping/how-bookkeeping-works/2.png",
+    "title": "Streamlined Communication",
+    "description": "You’ll stay in touch with your dedicated account manager through zoom, meet or email. Ask questions, review flagged items & get clarity."
+  },
+  {
+    "imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-3.svg",
+    "noSrc": "/images/services/bookkeeping/how-bookkeeping-works/3.png",
+    "title": "Monthly Reports That Matter",
+    "description": "Your books are closed by the end of every month, fully reconciled and CPA-ready. Get clean P&L, Balance Sheet, Cash Flow Statement and custom reports."
+  }
+]

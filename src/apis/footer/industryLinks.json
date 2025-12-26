@@ -1,0 +1,8 @@
+[
+	{ "path": "/industry/stone-distributors--suppliers", "label": "Stone distributors & suppliers" },
+	{ "path": "/industry/stone-fabricators", "label": "Stone fabricators" },
+	{ "path": "/industry/architects--designers", "label": "Architects & interior designers" },
+	{ "path": "/industry/launchpad-smbs", "label": "SMBs" },
+	{ "path": "/industry/launchpad-startups", "label": "Startups" },
+	{ "path": "/for-cpa-firms", "label": "CPA & CPA firms" }
+]

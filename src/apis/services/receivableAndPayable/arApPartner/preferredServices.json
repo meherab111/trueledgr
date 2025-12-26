@@ -1,0 +1,32 @@
+[
+	{
+		"imgSrc": "/images/services/receivable-payable/ar-ap-partner/icon-1.png",
+		"title": "Predictable Cash Flow, Month After Month",
+		"description": "No more guessing who owes what or chasing payments last minute. We track receivables and payables with discipline."
+	},
+	{
+		"imgSrc": "/images/services/receivable-payable/ar-ap-partner/icon-2.png",
+		"title": "Clean Aging Reports & Clear Follow-Ups",
+		"description": "Every invoice, bill, and due date is tracked, with structured reminders and follow-up SOPs that don’t let things slip."
+	},
+	{
+		"imgSrc": "/images/services/receivable-payable/ar-ap-partner/icon-3.png",
+		"title": "Vendor Credits & Early-Pay Discounts Captured",
+		"description": "Stop leaving money on the table. We apply supplier credits, recover lost discounts, and ensure nothing gets missed."
+	},
+	{
+		"imgSrc": "/images/services/receivable-payable/ar-ap-partner/icon-4.png",
+		"title": "Collections, Without the Chaos",
+		"description": "We follow up with professionalism and consistency, helping you get paid faster, without straining customer relationships."
+	},
+	{
+		"imgSrc": "/images/services/receivable-payable/ar-ap-partner/icon-5.png",
+		"title": "One Point of Contact. All Gets Done.",
+		"description": "Your account manager handles the full AR/AP cycle — no handholding, no back-and-forth, just clean execution."
+	},
+	{
+		"imgSrc": "/images/services/receivable-payable/ar-ap-partner/icon-6.png",
+		"title": "Enterprise-Grade Security & Compliance",
+		"description": "Every payment, statement, and report is protected with encryption, access controls, and audit-ready documentation."
+	}
+]

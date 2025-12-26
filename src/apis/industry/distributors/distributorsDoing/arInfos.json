@@ -1,0 +1,20 @@
+[
+	{
+		"description": "Cross-checking SPS invoices with sales orders for accuracy"
+	},
+	{
+		"description": "Maintaining AR ageing buckets (30/60/90+ days) for visibility and control"
+	},
+	{
+		"description": "Sharing client account statements for timely reconciliation and follow-up"
+	},
+	{
+		"description": "Flagging overdue balances to assigned sales reps or managers"
+	},
+	{
+		"description": "Reconciling short-pays, bounced checks, credit notes, and advances"
+	},
+	{
+		"description": "Generating rep-wise DSO reports and highlighting high-risk accounts"
+	}
+]

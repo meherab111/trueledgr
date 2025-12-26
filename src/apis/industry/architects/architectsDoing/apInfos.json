@@ -1,0 +1,20 @@
+[
+	{
+		"description": "Recording subcontractor, consultant, rent, and admin bills with correct tagging"
+	},
+	{
+		"description": "Matching invoices to POs and ensuring approval before payment"
+	},
+	{
+		"description": "Maintaining AP ageing by vendor and due date to prevent penalties"
+	},
+	{
+		"description": "Routing bills through structured approval workflows with audit trails"
+	},
+	{
+		"description": "Sharing weekly payment schedules with leadership for cash planning"
+	},
+	{
+		"description": "Tracking advances and reconciling vendor statements for accuracy"
+	}
+]

@@ -1,0 +1,27 @@
+[
+	{
+		"title": "Bank-Grade Encryption - In Transit & At Rest",
+		"description": "All financial data is protected using AES-256 and SSL/TLS encryption - whether it’s stored, emailed, or shared",
+		"tools" : "Zoho WorkDrive, Zoho Mail, HTTPS-secured systems"
+	},
+	{
+		"title": "Strict Access Controls with 2FA & Vaults",
+		"description": "Only assigned team members can access specific client files - nothing more. Every login requires 2FA and all passwords are stored in encrypted vaults",
+		"tools" : "Zoho Vault, Role-Based Access, IP/Device Restrictions"
+	},
+	{
+		"title": "Logs, Audits & Real-Time Monitoring",
+		"description": "We monitor every access log and conduct regular internal reviews. Security audits are done in partnership with CERT-IN empanelled cybersecurity firms",
+		"tools" : "SecureLayer7, Zoho Admin Logs, Audit Reports"
+	},
+	{
+		"title": "Daily Backups & Disaster Recovery",
+		"description": "Client data is backed up automatically every day. In case of accidental loss or breach, we can restore operations within hours",
+		"tools" : "Acronis Backup, Zoho WorkDrive Restore, Local Redundancy"
+	},
+	{
+		"title": "Trained Staff. Documented SOPs. Zero Guesswork",
+		"description": "Every team member is trained in confidentiality standards, phishing detection, and secure",
+		"tools" : "With logs and SOP updates tracked quarterly"
+	}
+]

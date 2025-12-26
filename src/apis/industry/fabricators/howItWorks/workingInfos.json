@@ -1,0 +1,20 @@
+[
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-1.png",
+		"noSrc": "/images/industry/distributors/how-it-works/1.png",
+		"title": "Seamless Onboarding",
+		"description": "We start with a quick consultation. We connect to your financial tools like Stone Profit System, QuickBooks, and Gusto/AD. Your books are set up with clean, accurate records from day one."
+	},
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-2.png",
+		"noSrc": "/images/industry/distributors/how-it-works/2.png",
+		"title": "Streamlined Communication",
+		"description": "Your dedicated account manager checks in weekly. You get simple updates, quick answers for any flagged items."
+	},
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-3.png",
+		"noSrc": "/images/industry/distributors/how-it-works/3.png",
+		"title": "Monthly Reports That Matter",
+		"description": "We reconcile and close your books by the 5th of each month. You get clean P&L, Balance Sheet, Cash Flow, and key reports—so you can make better business decisions."
+	}
+]

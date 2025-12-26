@@ -1,0 +1,38 @@
+[
+	{
+		"title": "Services",
+		"links": [
+			{ "path": "/services/bookkeeping-service", "label": "Monthly bookkeeping" },
+			{ "path": "/services/catch-up-bookkeeping", "label": "Catch up bookkeeping" },
+			{ "path": "/services/payroll-service", "label": "Payroll services" },
+			{ "path": "/services/receivable--payable", "label": "Accounts receivable" },
+			{ "path": "/services/receivable--payable", "label": "Accounts payable" }
+		]
+	},
+	{
+		"title": "Industries",
+		"links": [
+			{ "path": "/industry/stone-distributors--suppliers", "label": "Stone distributors & suppliers" },
+			{ "path": "/industry/stone-fabricators", "label": "Stone fabricators" },
+			{ "path": "/industry/architects--designers", "label": "Architects & interior designers" },
+			{ "path": "/industry/launchpad-smbs", "label": "SMBs" },
+			{ "path": "/industry/launchpad-startups", "label": "Startups" },
+			{ "path": "/for-cpa-firms", "label": "CPA & CPA firms" }
+		]
+	},
+	{
+		"title": "Resources",
+		"links": [
+			{ "path": "/", "label": "Blog" },
+			{ "path": "/", "label": "FAQ" }
+		]
+	},
+	{
+		"title": "Company",
+		"links": [
+			{ "path": "/about", "label": "About us" },
+			{ "path": "/", "label": "How it works" },
+			{ "path": "/contact", "label": "Contact us" }
+		]
+	}
+]

@@ -1,0 +1,26 @@
+[
+	{
+		"description": "Posting final journal entries and closing the books monthly"
+	},
+	{
+		"description": "Reconciling revenue, purchases, and expenses across all accounts"
+	},
+	{
+		"description": "Locking all bank reconciliations and verifying AR/AP balances"
+	},
+	{
+		"description": "Validating invoice-level landed cost via SPS audits"
+	},
+	{
+		"description": "Preparing monthly P&L, Balance Sheet, and Cash Flow statements"
+	},
+	{
+		"description": "Filing DR-15 sales tax returns with the correct state (e.g. Florida)"
+	},
+	{
+		"description": "Reviewing GL for duplicates, misclassifications, or financial spikes"
+	},
+	{
+		"description": "Coordinating with CPAs on 1120/1065 filings and storing year-end docs"
+	}
+]

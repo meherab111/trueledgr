@@ -1,0 +1,122 @@
+[
+	{
+		"title": "Profit & Loss",
+		"subtitle": "Know what you're earning, where you're bleeding.",
+		"answer": "This report breaks down your monthly revenue vs. expenses and syncs directly with your landed cost entries. It compares current numbers to previous months, flags outlier trends (like sudden expense spikes or revenue dips), and highlights which departments are impacting your bottom line.",
+		"points": [
+			"Monitor monthly margins with accuracy",
+			"Catch abnormal spending or cost increases early",
+			"Track profitability by business department",
+			"Understand why your profit dipped or grew this month"
+		]
+	},
+	{
+		"title": "Cash Flow Statement",
+		"subtitle": "Profit ≠ cash - Understand exactly how your cash moved last month.",
+		"answer": "This report shows where your money came from and where it went across operations, inventory, payrolls  and other cash activities. It ties your P&L, AR/AP, and bank balance together to give a clean view of cash movement. No estimates, just real numbers from last month’s books.",
+		"points": [
+			"See how much cash operations truly generated",
+			"Track payouts: freight, payroll, vendor bills, rent",
+			"Match cash movement with your P&L and collections",
+			"Flag unhealthy burn or unexpected cash drops",
+			"Predict shortfalls and plan accordingly",
+			"Identify timing gaps between billing and collection"
+		]
+	},
+	{
+		"title": "Aged Receivables & Payables",
+		"subtitle": "Track what you’re owed and what you owe with ageing to get total clarity.",
+		"answer": "See a real-time breakdown of accounts receivable and payable in 30, 60, and 90+ day buckets. Spot overdue invoices instantly, map each receivable to the responsible sales rep, and highlight stuck cash.On the payable side, get visibility into upcoming vendor and supplier dues. So you can plan payments, avoid penalties, and maintain strong vendor relationships.",
+		"points": [
+			"Prioritise collections and vendor payments based on due dates",
+			"Reduce ageing and improve working capital",
+			"Avoid late fees and protect vendor relationships",
+			"Time payments to align with incoming cash",
+			"Spot risky clients and plan follow-ups or terms",
+			"Forecast cash flow with full AP/AR visibility"
+		]
+	},
+	{
+		"title": "Monthly Fund Requirement Forecast",
+		"subtitle": "See exactly how much cash you’ll need each week and why.",
+		"answer": "This report breaks down your upcoming cash obligations by each week of the month, covering containers, vendor payments, freight, trucking, CHA, payroll, rent, and more. It compares your current bank balance with total fund requirements and flags any shortfall. We also link customer dues and AR ageing to suggest which clients to follow up with, so you can close cash gaps before they cause delays.",
+		"points": [
+			"Plan weekly collections to clear containers without delays",
+			"Avoid demurrage and last-minute cash shortages",
+			"Get visibility into all upcoming dues — freight, vendors, and OPEX",
+			"Follow up with the right customers to close the cash gap",
+			"Stay cash-ready and in control all month long"
+		]
+	},
+	{
+		"title": "Container Landed Cost Report",
+		"subtitle": "Know your real cost per slab—freight to warehouse.",
+		"answer": "Breaks down freight, duty, CHA, and trucking per container to calculate landed cost per slab. Helps validate COGS, align margins, and ensure accurate inventory valuation.",
+		"points": [
+			"Track slab-level cost accuracy",
+			"Reconcile SPS vs. QuickBooks",
+			"Price smarter, protect margins"
+		]
+	},
+	{
+		"title": "Inventory Ageing Report",
+		"subtitle": "Spot stuck slabs and unlock blocked capital.",
+		"answer": "This report shows how long each slab has been sitting, what is fresh, what is stuck, and what has been idle beyond 180 or 365 days. It categorises inventory by material type, warehouse, and age bracket. You can easily identify slow-moving or dead stock. It’s the simplest way to make smarter purchase decisions, clear out idle inventory, and turn stock into cash.",
+		"points": [
+			"See what’s stuck, what’s moving, and what needs to go",
+			"Reduce overbuying and release frozen capital",
+			"Build smarter restocking and clearance strategies",
+			"Boost warehouse efficiency and margin recovery"
+		]
+	},
+	{
+		"title": "Buying Recommendation Report",
+		"subtitle": "Reorder what’s working, hold what’s not—based on real data.",
+		"answer": "Tired of guessing what to reorder — and ending up with overstock or stockouts? This report compares sales trends with current stock, open POs, and products “on water” to highlight what needs urgent restock, what’s already inbound, and what can be delayed or skipped. Each item is assigned a priority level (L1–L4) based on sales velocity and margin contribution; higher-level products can be stocked more aggressively",
+		"points": [
+			"Reorder fast-moving products before they go out of stock",
+			"Stop wasting cash on dead inventory",
+			"Cut holding costs and stock smarter",
+			"Align purchases with real-time demand and PO pipeline"
+		]
+	},
+	{
+		"title": "Sales Performance & Client Retention Report",
+		"subtitle": "Know which reps — and which clients — are truly growing your business",
+		"answer": "This report combines sales rep performance with client-level behavior to give you a full view of sales effectiveness and revenue health.  It tracks each rep’s sales, margin contribution, collections, and retention across their accounts — while also ranking your top  clients by spend, margin, and payment reliability. You’ll spot revenue leaks, delayed collections, and silent churn before it hits your cash flow.",
+		"points": [
+			"Compare rep activity to actual client performance and collections",
+			"Catch dropping margins, disengaged clients, and low-retention accounts",
+			"Track sales, collections, and repeat orders in one view",
+			"Focus follow-ups on high-margin, high-retention clients to drive stable growth"
+		]
+	},
+	{
+		"title": "Sales Reps Commission",
+		"subtitle": "Make sure you're paying for performance, not just promises.",
+		"answer": "Paying commissions? Make sure you’re rewarding the right performance, not just top-line numbers. This report shows the earnings of each sales representative, based on actual sales, profit margins, and collections. It displays each rep’s monthly or quarterly performance, compares it with their commission plan, shows how much was collected versus billed, and flags if any targets were missed or deductions apply. No more confusion. No inflated payouts. Just clean, fair, and transparent commissions that motivate the right behaviour and protect your bottom line.",
+		"points": [
+			"Track rep earnings based on sales, margins, and collections",
+			"Align payouts with actual business impact",
+			"Avoid rewarding uncollected or low-margin sales",
+			"Build a results-driven sales team that protects your bottom line"
+		]
+	},
+	{
+		"title": "Sales Rep Scorecard",
+		"subtitle": "Is your sales rep driving real results — or just racking up payroll?",
+		"answer": "This monthly scorecard tracks each rep’s performance: sales closed, margin generated, cash collected, and new customers added — all compared to set targets. It calculates total earnings and checks whether results justify their compensation. You’ll see clear ROI per rep. The report also breaks down customer-level profitability to highlight which clients are boosting margins and which ones are dragging you down.",
+		"points": [
+			"Track new wins vs. the quality of revenue",
+			"Spot low-margin or unprofitable deals",
+			"Align bonuses with outcomes that matter",
+			"Keep your sales team sharp, focused, and accountable"
+		]
+	},
+	{
+		"title": "KPI Dashboard",
+		"subtitle": "Every business has its own success metrics — we’ll define yours, and track them with precision.",
+		"answer": "Stone  Distributors don’t just sell stone — they manage massive inventory, wide credit cycles, and margin-sensitive deals. We build a custom dashboard tracking your landed cost accuracy, slab turnover, sales rep profitability, top 50 customer retention, and AR/AP days. So you’re not just seeing revenue — you’re seeing which customers, reps, and SKUs are actually growing your business month after month.",
+		"points": []
+	}
+]

@@ -1,0 +1,17 @@
+[
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/add-ons-catchup/img-1.svg",
+		"title": "Payroll Services",
+		"description": "We run payroll accurately, file taxes on time, and keep your business 100% compliant without stress."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/add-ons-catchup/img-2.svg",
+		"title": "Accounts Receivable & Payable Services",
+		"description": "From chasing invoices to paying vendors, we manage AR/AP smoothly - improving cash flow and eliminating late payment stress."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/add-ons-catchup/img-3.svg",
+		"title": "Bookkeeping",
+		"description": "We take the stress out of bookkeeping with expert support, clean monthly reports, and CPA-ready financials."
+	}
+]

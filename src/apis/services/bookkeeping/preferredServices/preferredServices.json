@@ -1,0 +1,32 @@
+[
+	{
+		"imgSrc": "/images/services/bookkeeping/preferred-services/icon-1.png",
+		"title": "Accurate Bookkeeping, Backed by SOPs and 3-Layer Review",
+		"description": "Pre-vetted U.S.-trained professionals follow strict SOPs and CPA-style checklists with 3-layer review for accuracy."
+	},
+	{
+		"imgSrc": "/images/services/bookkeeping/preferred-services/icon-2.png",
+		"title": "Dedicated Account Manager with USA Aligned Hours",
+		"description": "Your account manager ensures delivery, training, quality checks, and smooth communication in sync with your time zone."
+	},
+	{
+		"imgSrc": "/images/services/bookkeeping/preferred-services/icon-3.png",
+		"title": "Expert Use of Leading Accounting Tools",
+		"description": "We handle QuickBooks, Xero, ADP, Gusto, and SPS with precision for seamless bookkeeping, payroll, and reporting."
+	},
+	{
+		"imgSrc": "/images/services/bookkeeping/preferred-services/icon-4.png",
+		"title": "Financial Reports That Drive Better Decisions",
+		"description": "Beyond clean books, we deliver tailored P&L, Balance Sheet, Cash Flow, KPI dashboards, and custom strategic reports."
+	},
+	{
+		"imgSrc": "/images/services/bookkeeping/preferred-services/icon-5.png",
+		"title": "Enterprise-Grade Data Security and Confidentiality",
+		"description": "Your financial data is protected with 256-bit encryption, strict 2FA, ISO-aligned systems, and regular compliance audits."
+	},
+	{
+		"imgSrc": "/images/services/bookkeeping/preferred-services/icon-6.png",
+		"title": "A Scalable System That Evolves With Your Business",
+		"description": "From startup to scale, expand roles, insights, and reporting without switching firms or retraining new accounting vendors."
+	}
+]

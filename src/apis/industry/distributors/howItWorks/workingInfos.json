@@ -1,0 +1,20 @@
+[
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-1.svg",
+		"noSrc": "/images/industry/distributors/how-it-works/1.png",
+		"title": "Seamless Onboarding",
+		"description": "We begin with a quick consultation, connect to your financial tools (SPS, QuickBooks, ADP), and set up your books with clean, accurate records from day one"
+	},
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-2.svg",
+		"noSrc": "/images/industry/distributors/how-it-works/2.png",
+		"title": "Streamlined Communication",
+		"description": "Your dedicated bookkeeper stays in touch through weekly check-ins. You’ll get clear updates, resolve flagged items quickly, and avoid back-and-forth."
+	},
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-3.svg",
+		"noSrc": "/images/industry/distributors/how-it-works/3.png",
+		"title": "Monthly Reports That Matter",
+		"description": "Your books are reconciled and closed by the 15th of every month. We deliver clean P&L, Balance Sheet, Cash Flow, and KPI reports that drive better business decisions."
+	}
+]

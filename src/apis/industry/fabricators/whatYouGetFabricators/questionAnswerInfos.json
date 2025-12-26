@@ -1,0 +1,106 @@
+[
+	{
+		"title": "Profit & Loss (P&L)",
+		"subtitle": "Know what you're earning, where profits are leaked.",
+		"answer": "This report summarises monthly revenue vs. expenses, giving you a clean view of profitability across all jobs and departments. It compares this month’s performance with previous ones and flags any spikes.  and highlights which departments are impacting your bottom line.  No more guessing where margins are lost.",
+		"points": [
+			"Monitor monthly margins with accuracy",
+			"Catch abnormal spending or cost increases early",
+			"Track profitability by business department",
+			"Understand why your profit dipped or grew this month"
+		]
+	},
+	{
+		"title": "Cash Flow Statement",
+		"subtitle": "Profit ≠ cash - Understand exactly how your cash moved last month.",
+		"answer": "This report shows where your money came from and where it went across operations, inventory, payrolls  and other cash activities. It ties your P&L, AR/AP, and bank balance together to give a clean view of cash movement. No estimates, just real numbers from last month’s books.",
+		"points": [
+			"See how much cash operations truly generated",
+			"Track payouts: freight, payroll, vendor bills, rent",
+			"Match cash movement with your P&L and collections",
+			"Flag unhealthy burn or unexpected cash drops",
+			"Predict shortfalls and plan accordingly",
+			"Identify timing gaps between billing and collection"
+		]
+	},
+	{
+		"title": "Aged Receivables & Payables",
+		"subtitle": "Track what you’re owed and what you owe with ageing to get total clarity.",
+		"answer": "See a real-time breakdown of accounts receivable and payable in 30, 60, and 90+ day buckets. Spot overdue invoices instantly, map each receivable to the responsible sales rep, and highlight stuck cash.On the payable side, get visibility into upcoming vendor and supplier dues. So you can plan payments, avoid penalties, and maintain strong vendor relationships.",
+		"points": [
+			"Prioritise collections and vendor payments based on due dates",
+			"Reduce ageing and improve working capital",
+			"Avoid late fees and protect vendor relationships",
+			"Time payments to align with incoming cash",
+			"Spot risky clients and plan follow-ups or terms",
+			"Forecast cash flow with full AP/AR visibility"
+		]
+	},
+	{
+		"title": "Monthly Fund Requirement Forecast",
+		"subtitle": "See exactly how much cash you’ll need each week and why.",
+		"answer": "This report breaks down your weekly fund requirements across slab payments, installer and subcontractor payroll, warehouse rent, equipment leases, and vendor bills. It matches your upcoming payables with AR collections, showing which customer invoices are due this week, which are overdue, and where to follow up. You’ll get a clear picture of your current bank balance vs. outgoing dues, and alerts for any shortfall in advance, so you can stay cash-ready and avoid disruption.",
+		"points": [
+			"Plan weekly collections tied to job milestones and hold releases",
+			"Avoid cash gaps that delay fabrication, delivery, or payments",
+			"Prioritise follow-ups with customers whose invoices can close this week's gap",
+			"Stay in control of cash flow and protect operational continuity"
+		]
+	},
+	{
+		"title": "Container Landed Cost Report",
+		"subtitle": "Know your real cost per slab—freight to warehouse.",
+		"answer": "Breaks down freight, duty, CHA, and trucking per container to calculate landed cost per slab. Helps validate COGS, align margins, and ensure accurate inventory valuation.",
+		"points": ["Track slab-level cost accuracy", "Reconcile SPS vs. QuickBooks", "Price smarter, protect margins"]
+	},
+	{
+		"title": "Budget vs Actual Report",
+		"subtitle": "What you planned vs. what you spent — see the gap before it widens.",
+		"answer": "This report compares your original job budgets to actual spend across materials, labor, fabrication, install, and delivery. We flag variance percentages for each cost category — highlighting where you’re overrunning and where you’re saving. Whether you're quoting by project or phase, it helps you realign pricing, avoid margin slippage, and make smarter forecasting decisions going forward.",
+		"points": [
+			"Catch cost overruns before they hit your profit",
+			"Validate or update pricing for future jobs",
+			"See if you’re overstaffing or overbuying materials",
+			"Set tighter estimates and manage client expectations"
+		]
+	},
+	{
+		"title": "Project Profitability Report",
+		"subtitle": "Know exactly which fabrication jobs protected margin — and which ones bled it.",
+		"answer": "This report breaks down revenue vs. actual job costs for every project — including slabs, labor, subcontractors, delivery, fabrication, and install. It calculates gross profit per job, flags scope creep, and surfaces margin leaks that go unnoticed during execution. You’ll know which clients, job types, or sales reps are driving profitability — and which aren’t.",
+		"points": [
+			"Price future fabrication jobs with real margin data",
+			"Flag jobs with high overruns or low ROI early",
+			"Compare profit trends across job types or sales channels",
+			"Cut unprofitable installs, rep relationships, or client segments"
+		]
+	},
+	{
+		"title": "Inventory Ageing Report",
+		"subtitle": "Know which slabs are moving, which are stuck and what it's costing you and unlock blocked capital.",
+		"answer": "This report shows how long each slab or remnant has been sitting in your fabrication yard — sorted by material type, hold status, and ageing bracket (30/60/90/180/365+ days). It highlights slabs that are idle, mis-tagged, or stuck in customer holds, helping you take smarter inventory and cash flow decisions. It also flags materials that haven’t moved post-hold or were cut for cancelled jobs, so you can reclaim space and working capital.",
+		"points": [
+			"Identify slow-moving slabs or unused remnants",
+			"Reduce working capital locked in old or held inventory",
+			"Plan reuse, clearance, or liquidation before slabs lose value",
+			"Improve purchasing, space planning, and warehouse turns"
+		]
+	},
+	{
+		"title": "Sales Rep Commission & Scorecard",
+		"subtitle": "Make sure your reps earn based on collected revenue and job margins — not just closing deals.",
+		"answer": "This report tracks each sales rep’s full performance cycle — from leads closed to revenue collected. It ties commissions to actual job profitability, factoring in collected payments, gross margins. You’ll see how much each rep earned, what they sold, what margin they delivered, and whether they brought in profitable jobs or just bookings. This ensures commissions are aligned with true business outcomes, not inflated invoices.",
+		"points": [
+			"Pay reps based on collected revenue and margin delivered",
+			"Avoid overpaying for low-margin or unpaid jobs",
+			"Compare rep earnings to actual contribution and client quality",
+			"Build a performance-driven sales culture tied to bottom-line impact"
+		]
+	},
+	{
+		"title": "KPI Dashboard",
+		"subtitle": "Every business has its own success metrics — we’ll define yours, and track them with precision.",
+		"answer": "No two stone fabrication shops run alike — and your dashboard should reflect that. We custom-build a KPI view around your operational realities: install vs contractor sales margins, labor efficiency, slab movement rates, DSO, and AR trends. You’ll know which projects are leaking profit, where teams are underutilized, and how cash is actually flowing. One dashboard, updated monthly, with nothing you don’t need — and everything you do.",
+		"points": []
+	}
+]

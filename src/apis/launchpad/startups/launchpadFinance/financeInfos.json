@@ -1,0 +1,61 @@
+[
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-1.png",
+		"title": "Bookkeeping Setup",
+		"points": [
+			"Historical catch-up (if needed)",
+			"Chart of accounts cleanup",
+			"Monthly reconciliations & entries",
+			"Clean P&L + Balance Sheet from Month 1"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-2.png",
+		"title": "Payroll Setup + Compliance",
+		"points": [
+			"Set up with Gusto, ADP, or your platform",
+			"Process salaries, bonuses, PTO, and contractors",
+			"Pay cycle structuring (monthly, biweekly, etc.)",
+			"File W-2s, 1099s, and all tax returns"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-3.png",
+		"title": "AP/AR Management",
+		"points": [
+			"Vendor & customer master data cleanup",
+			"weekly payments, billing, and follow-ups",
+			"Track overdue invoices & vendor payment cycles",
+			"Clean AP/AR ageing with full reconciliation"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-4.png",
+		"title": "Cash Flow + KPI Dashboard",
+		"points": [
+			"Track cash flow & burn rate",
+			"Monitor weekly/monthly spend and collections",
+			"Get key startup KPIs & metrics in one dashboard",
+			"Weekly email summaries plus dashboard access"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-5.png",
+		"title": "Sales Tax Setup + CPA Coordination",
+		"points": [
+			"State & local sales tax prep + filings ",
+			"Tax deadline reminders",
+			"Coordinate with your CPA for year-end compliance",
+			"Ensure books are tax-ready and properly mapped"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-6.png",
+		"title": "Founder Success Toolkit",
+		"points": [
+			"Access to Experts — Get your finance + GTM questions answered",
+			"Business Banking & Credit Card — We’ll connect you with top providers",
+			"Cap Table Setup — Full setup + guided onboarding"
+		]
+	}
+]

@@ -1,0 +1,27 @@
+[
+	{ "path": "/", "label": "Home" },
+	{
+		"path": "/services",
+		"label": "Services",
+		"dropdown": [
+			"Bookkeeping service",
+			"Receivable & Payable",
+			"Payroll Service",
+			"Catch-Up Bookkeeping"
+		]
+	},
+	{
+		"path": "/industry",
+		"label": "Industry",
+		"dropdown": [
+			"Stone Distributors & Suppliers",
+			"Stone Fabricators",
+			"Architects & Designers",
+			"Launchpad Startups",
+			"Launchpad SMBs"
+		]
+	},
+	{ "path": "/blog", "label": "Blog" },
+	{ "path": "/about", "label": "About Us" },
+	{ "path": "/contact", "label": "Contact Us" }
+]

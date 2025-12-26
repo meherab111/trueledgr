@@ -1,0 +1,17 @@
+[
+	{
+		"imgSrc": "/images/services/receivable-payable/add-ons-rec-pay/img-1.svg",
+		"title": "Payroll Services",
+		"description": "We run payroll accurately, file taxes on time, and keep your business 100% compliant without stress."
+	},
+	{
+		"imgSrc": "/images/services/receivable-payable/add-ons-rec-pay/img-2.svg",
+		"title": "Bookkeeping",
+		"description": "We take the stress out of bookkeeping with expert support, clean monthly reports, and CPA-ready financials."
+	},
+	{
+		"imgSrc": "/images/services/receivable-payable/add-ons-rec-pay/img-3.svg",
+		"title": "Catch-Up Bookkeeping Services",
+		"description": "Behind on books? We clean, reconcile, and deliver accurate, audit-ready financials fast - no more messy backlog."
+	}
+]

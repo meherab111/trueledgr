@@ -1,0 +1,20 @@
+[
+  {
+    "imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-1.svg",
+    "noSrc": "/images/services/bookkeeping/how-bookkeeping-works/1.png",
+    "title": "Onboarding Made Simple",
+    "description": "We kick things off with a quick call, connect your accounting tools, and get your books fully set up - fast, secure, and stress-free."
+  },
+  {
+    "imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-2.svg",
+    "noSrc": "/images/services/bookkeeping/how-bookkeeping-works/2.png",
+    "title": "Weekly Execution",
+    "description": "Each week, we record transactions, reconcile accounts, and manage your AR/AP — while sharing updates so you stay in the loop."
+  },
+  {
+    "imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-3.svg",
+    "noSrc": "/images/services/bookkeeping/how-bookkeeping-works/3.png",
+    "title": "Monthly Reports & CPA-Ready Books",
+    "description": "By the end of each month, you get clean P&L, Balance Sheet, Cash Flow, and AR/AP reports — with insights you can use."
+  }
+]

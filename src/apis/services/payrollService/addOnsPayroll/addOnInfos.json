@@ -1,0 +1,17 @@
+[
+	{
+		"imgSrc": "/images/services/payroll-service/add-ons-payroll/img-1.svg",
+		"title": "Bookkeeping Services",
+		"description": "We take the stress out of bookkeeping with expert support, clean monthly reports, and CPA-ready financials."
+	},
+	{
+		"imgSrc": "/images/services/payroll-service/add-ons-payroll/img-2.svg",
+		"title": "Accounts Receivable & Payable Services",
+		"description": "From chasing invoices to paying vendors, we manage AR/AP smoothly - improving cash flow and eliminating late payment stress."
+	},
+	{
+		"imgSrc": "/images/services/payroll-service/add-ons-payroll/img-3.svg",
+		"title": "Catch-Up Bookkeeping Services",
+		"description": "Behind on books? We clean, reconcile, and deliver accurate, audit-ready financials fast - no more messy backlog."
+	}
+]

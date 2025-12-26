@@ -1,0 +1,32 @@
+[
+	{
+		"imgSrc": "/images/home/industry-we-serve/icon-1.png",
+		"title": "Stone Distributors",
+		"description": "Track landed costs, inventory ageing, and sales commissions."
+	},
+	{
+		"imgSrc": "/images/home/industry-we-serve/icon-2.png",
+		"title": "Stone Fabricators",
+		"description": "Manage holds, orders, showroom sales, and contractor billing."
+	},
+	{
+		"imgSrc": "/images/home/industry-we-serve/icon-3.png",
+		"title": "Architects & Interior Designers",
+		"description": "Milestone billing, Project-wise expense tracking, WIP analysis, and vendor payout alignment."
+	},
+	{
+		"imgSrc": "/images/home/industry-we-serve/icon-4.png",
+		"title": "CPAs & CPA Firms",
+		"description": "Milestone billing, vendor coordination, and materials reconciliation."
+	},
+	{
+		"imgSrc": "/images/home/industry-we-serve/icon-5.png",
+		"title": "SMBs",
+		"description": "Payroll, AR/AP, cash flow and kpi tracking everything is clean and compliant."
+	},
+	{
+		"imgSrc": "/images/home/industry-we-serve/icon-6.png",
+		"title": "Startups",
+		"description": "Payroll, AR/AP, cash flow and kpi tracking everything is clean and compliant."
+	}
+]

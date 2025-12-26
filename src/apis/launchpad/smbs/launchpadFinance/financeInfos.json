@@ -1,0 +1,62 @@
+[
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-1.png",
+		"title": "Bookkeeping Setup",
+		"points": [
+			"Clean chart of accounts, structured from Day 1",
+			"Monthly entries, reconciliations & bank syncs",
+			"Clean P&L, Balance Sheet, and Cash Flow reports",
+			"Catch up on past months if you're starting behind"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-2.png",
+		"title": "Payroll Setup + Compliance",
+		"points": [
+			"Set up with Gusto, ADP, or your provider",
+			"Pay cycle structuring (monthly, biweekly, etc.)",
+			"Process salaries, bonuses, PTO, and contractors",
+			"File W-2s, 1099s, and all tax returns"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-3.png",
+		"title": "AP/AR Management",
+		"points": [
+			"Set up invoice formats, vendor & customer data",
+			"Run weekly payments, billing, and follow-ups",
+			"Track overdue invoices and vendor payment cycles",
+			"Clean AP/AR ageing with full reconciliation"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-4.png",
+		"title": "Cash Flow + KPI Dashboard",
+		"points": [
+			"Reports to help you track cash flow & key metrics",
+			"Monitor weekly/monthly spend and collections",
+			"Monthly insights into your business financial health",
+			"Custom dashboards designed for decision-making"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-5.png",
+		"title": "Sales Tax Setup + CPA Coordination",
+		"points": [
+			"State & local sales tax prep + filings ",
+			"Tax deadline reminders",
+			"Coordinate with your CPA for year-end compliance",
+			"Ensure books are tax-ready and properly mapped"
+		]
+	},
+	{
+		"imgSrc": "/images/launchpad/startups/launchpad-finance/icon-6.png",
+		"title": "SMB Growth Toolkit",
+		"points": [
+			"Access to US-trained finance experts for questions",
+			"Help with business banking & credit card setup",
+			"Cash flow planning and budgeting support",
+			"Financial advice tailored for SMB growth"
+		]
+	}
+]

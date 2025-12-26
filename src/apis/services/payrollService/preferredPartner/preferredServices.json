@@ -1,0 +1,32 @@
+[
+	{
+		"imgSrc": "/images/services/payroll-service/preferred-partner/icon-1.png",
+		"title": "Payroll that's always accurate and on time",
+		"description": "Every employee gets paid right and on time, and every payroll cycle you run, including bonuses, commissions."
+	},
+	{
+		"imgSrc": "/images/services/payroll-service/preferred-partner/icon-2.png",
+		"title": "Timesheets and overtime without the spreadsheet mess",
+		"description": "Track hours, approvals, PTO, and overtime without juggling messy spreadsheets or chasing your team for updates."
+	},
+	{
+		"imgSrc": "/images/services/payroll-service/preferred-partner/icon-3.png",
+		"title": "Complete Payroll Tax Filing & Compliance Support",
+		"description": "We handle all federal, state, and local payroll taxes - filed on time, fully compliant, zero worries."
+	},
+	{
+		"imgSrc": "/images/services/payroll-service/preferred-partner/icon-4.png",
+		"title": "One dedicated payroll expert handling everything for you",
+		"description": "From onboarding to final paychecks, your payroll expert manages everything - no follow-ups or repeating yourself."
+	},
+	{
+		"imgSrc": "/images/services/payroll-service/preferred-partner/icon-5.png",
+		"title": "Customised setup for your business workflow",
+		"description": "Whether you run bonuses, commissions, splits, or multi - cycle payrolls, we tailor it all to your exact workflow."
+	},
+	{
+		"imgSrc": "/images/services/payroll-service/preferred-partner/icon-6.png",
+		"title": "Complete Confidentiality with Enterprise-Grade Data Security",
+		"description": "We protect your data with encryption, role-based access, and strict protocols to keep financial data safe."
+	}
+]

@@ -1,0 +1,22 @@
+[
+	{
+		"imgSrc": "/images/about/our-values/value-1.png",
+		"title": "Accuracy with Clarity",
+		"description": "Every number tells a story."
+	},
+	{
+		"imgSrc": "/images/about/our-values/value-2.png",
+		"title": "Security First",
+		"description": "Bank-grade encryption and ISO-aligned systems."
+	},
+	{
+		"imgSrc": "/images/about/our-values/value-3.png",
+		"title": "Founder Empathy",
+		"description": "We move fast, because you don’t have time to wait."
+	},
+	{
+		"imgSrc": "/images/about/our-values/value-4.png",
+		"title": "Scalable by Design",
+		"description": "From 5 clients to 500, our pods and systems grow with you."
+	}
+]

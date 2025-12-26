@@ -1,0 +1,27 @@
+[
+	{
+		"imgSrc": "/images/home/renowned-brands/img-1.png",
+		"title": "Active Clients",
+		"result": "50+"
+	},
+	{
+		"imgSrc": "/images/home/renowned-brands/img-2.png",
+		"title": "Projects Completed",
+		"result": "100+"
+	},
+	{
+		"imgSrc": "/images/home/renowned-brands/img-3.png",
+		"title": "Software Expertise",
+		"result": "09+"
+	},
+	{
+		"imgSrc": "/images/home/renowned-brands/img-4.png",
+		"title": "Years Of Experience",
+		"result": "10+"
+	},
+	{
+		"imgSrc": "/images/home/renowned-brands/img-5.png",
+		"title": "Skilled Professionals",
+		"result": "15+"
+	}
+]

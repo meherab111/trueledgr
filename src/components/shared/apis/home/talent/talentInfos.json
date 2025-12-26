@@ -1,0 +1,37 @@
+[
+  {
+    "imgSrc": "/images/home/our-talents/icon-1.png",
+    "title": "Resume Screening",
+    "description": "Scored across 10 skill levels using CPA-specific benchmarks."
+  },
+  {
+    "imgSrc": "/images/home/our-talents/icon-2.png",
+    "title": "Communication Testing",
+    "description": "English fluency for email, Zoom, and client-ready delivery."
+  },
+  {
+    "imgSrc": "/images/home/our-talents/icon-3.png",
+    "title": "Technical Assessments",
+    "description": "Practical tests in accounting, tax, audit, Excel, GAAP."
+  },
+  {
+    "imgSrc": "/images/home/our-talents/icon-4.png",
+    "title": "Timezone Fit",
+    "description": "U.S. hours availability (7–9 hours/day for client-facing roles)."
+  },
+  {
+    "imgSrc": "/images/home/our-talents/icon-5.png",
+    "title": "Culture Match",
+    "description": "Professionalism, ownership mindset, & workflow adaptability."
+  },
+  {
+    "imgSrc": "/images/home/our-talents/icon-6.png",
+    "title": "Background Checks",
+    "description": "Education, criminal, employment, and references verified."
+  },
+  {
+    "imgSrc": "/images/home/our-talents/icon-7.png",
+    "title": "Final Interview",
+    "description": "Conducted by managers with USA  workflow experience. "
+  }
+]

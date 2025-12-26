@@ -1,0 +1,20 @@
+[
+	{
+		"description": "Recording bills from slab suppliers, vendors, CNC maintenance and rentals"
+	},
+	{
+		"description": "Maintaining AP ageing by vendor type and due date (30/60/90+ days)"
+	},
+	{
+		"description": "Reconciling debit notes, vendor advances, and delivery discrepancies"
+	},
+	{
+		"description": "Validating vendor statements to support reconciliations"
+	},
+	{
+		"description": "Preparing weekly payment schedules to avoid late fees and protect trust"
+	},
+	{
+		"description": "Segmenting AP reports by vendor category and liability type"
+	}
+]

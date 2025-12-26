@@ -1,0 +1,79 @@
+[
+	{
+		"title": "Profit & Loss",
+		"subtitle": "Know what you're earning, where profits are leaked.",
+		"answer": "This report summarises monthly revenue vs. expenses, giving you a clean view of profitability across all jobs and departments. It helps you understand where income is coming from and where costs are spiking. We highlight unusual trends, or expense categories that jump month to month.",
+		"points": [
+			"Monitor monthly margins with accuracy",
+			"Catch abnormal spending or cost increases early",
+			"Track profitability by business department",
+			"Understand why your profit dipped or grew this month"
+		]
+	},
+	{
+		"title": "Cash Flow Statement",
+		"subtitle": "Profit ≠ cash - Understand exactly how your cash moved last month.",
+		"answer": "This report reconciles cash inflows and outflows, showing exactly how money moved this month. It breaks down cash from operations, client collections, payroll outflows, vendor payments, tax deposits, and capital expenses. You’ll understand why your bank balance may feel tight even when you're billing big.",
+		"points": [
+			"See how much cash operations truly generated",
+			"Track payouts: freight, payroll, vendor bills, rent",
+			"Match cash movement with your P&L and collections",
+			"Flag unhealthy burn or unexpected cash drops",
+			"Predict shortfalls and plan accordingly",
+			"Identify timing gaps between billing and collection"
+		]
+	},
+	{
+		"title": "Aged Receivables & Payables",
+		"subtitle": "Track what you’re owed and what you owe with ageing to get total clarity.",
+		"answer": "See a real-time breakdown of accounts receivable and payable in 30, 60, and 90+ day buckets. Spot overdue invoices instantly, map each receivable to the responsible sales rep, and highlight stuck cash.On the payable side, get visibility into upcoming vendor and supplier dues. So you can plan payments, avoid penalties, and maintain strong vendor relationships.",
+		"points": [
+			"Prioritise collections and vendor payments based on due dates",
+			"Reduce ageing and improve working capital",
+			"Avoid late fees and protect vendor relationships",
+			"Time payments to align with incoming cash",
+			"Spot risky clients and plan follow-ups or terms",
+			"Forecast cash flow with full AP/AR visibility"
+		]
+	},
+	{
+		"title": "Budget vs Actual Report",
+		"subtitle": "What you planned vs. what you spent — finally side by side.",
+		"answer": "This report compares your original project budgets to actual expenses across phases, departments, or line items. It highlights overruns, cost savings, and percentage variances — so you can spot scope creep, missed forecasts, or inefficiencies early. Whether you’re managing hourly work, retainers, or milestone-based fees, this helps you course-correct faster and set tighter budgets in future.",
+		"points": [
+			"Flag overspending before it snowballs",
+			"Rebuild more accurate project budgets",
+			"Adjust expectations with clients mid-project",
+			"Improve planning for future phases or proposals"
+		]
+	},
+	{
+		"title": "Project Profitability Report",
+		"subtitle": "Identify which projects contributed to your bottom line — and which eroded it.",
+		"answer": "This report analyzes gross profit margins by comparing revenue against direct costs across each project — including labor, subcontractors, reimbursables, and consultant fees. It highlights underperforming jobs, cost overruns, and margin slippage. With job-level profitability visibility, you can course-correct early and refine pricing, scope, or resource allocation for future projects.",
+		"points": [
+			"Evaluate true profitability per client, project, or phase",
+			"Flag projects with scope creep, delays, or weak margins",
+			"Price future jobs with cleaner cost assumptions",
+			"Eliminate recurring low-margin project types from your pipeline"
+		]
+	},
+	{
+		"title": "Monthly Fund Requirement Forecast",
+		"subtitle": "See exactly how much cash you’ll need each week and why.",
+		"answer": "This report projects your weekly cash obligations — including slab payments, installer payroll, subcontractors, rent, utilities, and vendor dues. It syncs with AR ageing and upcoming collections to highlight which invoices are due this week, which are late, and which clients require follow-up.\n We compare your bank balance to total fund requirements and flag any shortfall in advance, so you can plan collections, chase overdue payments, and avoid operational disruptions.",
+		"points": [
+			"Plan weekly collections to clear expenses  slabs, labour, and vendor bills without delays",
+			"Avoid last-minute shortfalls or delayed payouts",
+			"Get visibility into all upcoming dues — freight, vendors, payroll and OPEX",
+			"Follow up with the right customers to close the cash gap",
+			"Stay cash-ready and in control all month long"
+		]
+	},
+	{
+		"title": "KPI Dashboard",
+		"subtitle": "Every business has its own success metrics — we’ll define yours, and track them with precision.",
+		"answer": "From utilization rates to net margin per project phase — architecture firms need different metrics than product businesses. We track staff billability, project-wise profitability, client payment cycles, and labor multiplier ratios. Each metric is customized to your model so you can see if your projects are efficient, if your team is profitable, and if your burn rate is sustainable. No noise. Just financial clarity.",
+		"points": []
+	}
+]

@@ -1,0 +1,14 @@
+[
+	{
+		"description": "+123 456 789",
+		"imgSrc": "/images/footer/phone-img.png"
+	},
+	{
+		"description": "trueledgr@gmail.com",
+		"imgSrc": "/images/footer/email-img.png"
+	},
+	{
+		"description": "Location",
+		"imgSrc": "/images/footer/map-img.png"
+	}
+]

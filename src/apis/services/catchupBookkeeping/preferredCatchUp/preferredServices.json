@@ -1,0 +1,32 @@
+[
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/preferred-catchup/icon-1.png",
+		"title": "A Month-by-Month Catch-Up System No Shortcut",
+		"description": "We rebuild each month separately, so your books stay timeline-accurate, audit-proof, and easy to explain to your CPA."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/preferred-catchup/icon-2.png",
+		"title": "Deep Cleanup, Not Just Data Entry",
+		"description": "We clean errors, fix misclassified entries, reconcile all accounts, and fix your chart of accounts - no duplicates, no confusion."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/preferred-catchup/icon-3.png",
+		"title": "CPA-Ready Financials for Every Missing Month",
+		"description": "Get clean P&L, Balance Sheet, and Cash Flow reports - labelled, organised, and built for tax-time clarity."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/preferred-catchup/icon-4.png",
+		"title": "A Dedicated Finance Pod With Senior Review",
+		"description": "Real bookkeepers handle your backlog, and senior accountants review every file before delivery."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/preferred-catchup/icon-5.png",
+		"title": "One Point of Contact Providing Total Clarity",
+		"description": "Your account manager runs the process end-to-end, so you never have to manage multiple people or explain things twice."
+	},
+	{
+		"imgSrc": "/images/services/catchup-bookkeeping/preferred-catchup/icon-6.png",
+		"title": "Complete Confidentiality with Enterprise-Grade Data Security",
+		"description": "We protect your books with encryption, role-based access, and strict protocols to keep financial data safe."
+	}
+]

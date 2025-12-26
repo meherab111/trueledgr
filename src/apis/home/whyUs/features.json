@@ -1,0 +1,31 @@
+[
+	{
+		"title": "Accuracy That Drives Growth",
+		"description": "Clean books, on-time reports, and every transaction reconciled—so your decisions are based on facts, not guesswork.",
+		"bullets": [
+			"Monthly reconciliation, reports & key metrics",
+			"AR/AP ageing updates",
+			"Inventory, payroll, and sales tax records all aligned"
+		],
+		"image": "/images/home/why-us/image-1.svg",
+		"reverse": true
+	},
+	{
+		"title": "Pre-Vetted Experts, Backed by Process",
+		"description": "Work with a pre-vetted finance pod led by a dedicated account manager — so you get clear answers, weekly updates, and zero miscommunication.",
+		"bullets": [
+			"Dedicated finance team with expert account manager",
+			"Each member vetted through a 7-step process",
+			"Every report passes a 3-step verification review before delivery"
+		],
+		"image": "/images/home/why-us/image-2.svg",
+		"reverse": false
+	},
+	{
+		"title": "Secure. Transparent. Always On Time.",
+		"description": "Your financial data and trust are protected at every step. No surprises, no last-minute rush.",
+		"bullets": ["Flat, fair pricing", "Audit-ready deliverables", "Secure with 256-bit encryption, strict 2FA, ISO-aligned systems, and regular compliance audits"],
+		"image": "/images/home/why-us/image-3.svg",
+		"reverse": true
+	}
+]

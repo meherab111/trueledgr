@@ -1,0 +1,20 @@
+[
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-1.svg",
+		"noSrc": "/images/industry/distributors/how-it-works/1.png",
+		"title": "Seamless Onboarding",
+		"description": "We kick things off with a brief call, connect to your financial tools, and have your books set up accurately."
+	},
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-2.svg",
+		"noSrc": "/images/industry/distributors/how-it-works/2.png",
+		"title": "Streamlined Communication",
+		"description": "Expect regular check-ins from your own account manager. Issues are flagged and resolved fast, so you always know what’s happening."
+	},
+	{
+		"imgSrc": "/images/industry/distributors/how-it-works/working-img-3.svg",
+		"noSrc": "/images/industry/distributors/how-it-works/3.png",
+		"title": "Monthly Reports That Matter",
+		"description": "Your books are closed and ready by the 5th of each month. Receive straightforward reports on P&L, Balance Sheet and Cash Flow."
+	}
+]

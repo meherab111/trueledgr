@@ -1,0 +1,36 @@
+name: 🚀 Deploy to Server
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  deploy:
+    name: 👔 Server Deployment
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: ♻️ Checkout code
+        uses: actions/checkout@v2
+
+      - name: 🪄 Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 20.18.3
+
+      - name: 🪂 Install dependencies
+        run: npm install --force
+
+      - name: 🧨 Build React application
+        run: npm run build
+
+      - name: 📂 Sync files
+        uses: leandrorepos/ftp-deploy@1.0.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          dangerous-clean-slate: true
+          local-dir: './dist/'
+          server-dir: '/domains/trueledgr.com/'

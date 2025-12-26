@@ -1,0 +1,7 @@
+[
+	{ "path": "/services/bookkeeping-service", "label": "Monthly bookkeeping" },
+	{ "path": "/services/catch-up-bookkeeping", "label": "Catch up bookkeeping" },
+	{ "path": "/services/payroll-service", "label": "Payroll services" },
+	{ "path": "/services/receivable--payable", "label": "Accounts receivable" },
+	{ "path": "/services/receivable--payable", "label": "Accounts payable" }
+]

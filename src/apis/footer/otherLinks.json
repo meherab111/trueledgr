@@ -1,0 +1,5 @@
+[
+	{ "path": "/about", "label": "About us" },
+	{ "path": "/", "label": "How it works" },
+	{ "path": "/contact", "label": "Contact us" }
+]

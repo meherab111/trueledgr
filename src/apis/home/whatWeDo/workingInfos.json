@@ -1,0 +1,26 @@
+[
+	{
+		"imgSrc": "/images/home/what-we-do/work-img-1.svg",
+		"title": "Bookkeeping Services",
+		"description": "We reconcile transactions, close books monthly, and deliver clean CPA-ready reports with custom insights for smarter financial decisions.",
+		"link": "Get Clean Monthly Books"
+	},
+	{
+		"imgSrc": "/images/home/what-we-do/work-img-2.svg",
+		"title": "Catch-Up Bookkeeping",
+		"description": "Behind months (or years) of bookkeeping? We fix messy records, reconcile everything, and give you stress-free accurate books.",
+		"link": "Get Caught Up Fast"
+	},
+	{
+		"imgSrc": "/images/home/what-we-do/work-img-3.svg",
+		"title": "Receivable & Payable Management",
+		"description": "We manage your entire cash cycle — sending invoices, tracking bills, chasing payments, and handling vendors for smooth operations.",
+		"link": "Fix My Cash Flow"
+	},
+	{
+		"imgSrc": "/images/home/what-we-do/work-img-4.svg",
+		"title": "Payroll Services",
+		"description": "We run payroll on time, track PTO and commissions, handle filings, and keep your business compliant without any stress.",
+		"link": "Run Payroll Without the Panic"
+	}
+]

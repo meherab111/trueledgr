@@ -1,0 +1,20 @@
+[
+	{
+		"imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-1.svg",
+		"noSrc": "/images/services/bookkeeping/how-bookkeeping-works/1.png",
+		"title": "Simple Onboarding & Setup",
+		"description": "We connect your payroll system, add employees, configure pay schedules, and ensure all state and federal filings are ready from Day 1."
+	},
+	{
+		"imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-2.svg",
+		"noSrc": "/images/services/bookkeeping/how-bookkeeping-works/2.png",
+		"title": "Accurate Payroll Processing",
+		"description": "We calculate wages, bonuses, commissions, manage timesheets, and process payments error free and always on time"
+	},
+	{
+		"imgSrc": "/images/services/bookkeeping/how-bookkeeping-works/working-img-3.svg",
+		"noSrc": "/images/services/bookkeeping/how-bookkeeping-works/3.png",
+		"title": "Reports, Filings & Full Compliance",
+		"description": "You get clean reports every cycle. We handle tax filings, W-2s, 1099s, and stay fully compliant so you never miss a deadline"
+	}
+]
