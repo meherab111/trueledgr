@@ -5,7 +5,7 @@ const OffshorePartner = () => {
 	const starArr = Array(5).fill(null);
 
 	return (
-		<section className="relative h-auto md:min-h-[750px] 2xl:h-[773px] bg-[url(/images/home/trusted-offshore/banner-bg-mobile.png)] md:bg-[url(/images/home/trusted-offshore/bg-dark.png)] bg-no-repeat bg-cover bg-center z-[1] max-2xl:px-[20px] max-2xl:pb-[20px]">
+		<section className="relative h-auto md:min-h-[750px] 2xl:h-[773px] bg-[url(/images/home/trusted-offshore/banner-bg-mobile.png)] md:bg-[url(/images/home/trusted-offshore/bg-dark.png)] bg-no-repeat bg-cover bg-center z-[1] max-2xl:px-[20px] max-2xl:pb-[20px] pt-[48px] md:pt-[54px]">
 			<div className="hidden md:block">
 				<img
 					src="/images/cpa/offshore-partner/bg-light.png"

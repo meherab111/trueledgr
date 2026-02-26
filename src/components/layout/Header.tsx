@@ -46,7 +46,7 @@ const Header = () => {
 	};
 
 	return (
-		<header className="bg-white w-full h-[69px] md:h-[84px] px-[4px] xs:px-[18px] md:px-[32px] xl:px-[78px] py-[16px] md:py-[18px] relative z-[100]">
+		<header className="fixed top-0 bg-white w-full h-[69px] md:h-[84px] px-[4px] xs:px-[18px] md:px-[32px] xl:px-[78px] py-[16px] md:py-[18px] z-[100]">
 			<nav className="flex items-center justify-between">
 				{/* Burger Icon */}
 				<div className="flex items-center">
@@ -128,7 +128,11 @@ const Header = () => {
 
 				<div className="flex items-center gap-[4px] xs:gap-[8px] sm:gap-[12px] 2xl:gap-[24px] sm:ml-[24px] md:ml-0">
 					<Link to="/for-cpa-firms">
-						<Button size="medium" type="tertiary" className="max-xs-340px:bg-btn-blue max-xs-340px:text-white max-md:text-[10px]">
+						<Button
+							size="medium"
+							type="tertiary"
+							className="max-xs-340px:bg-btn-blue max-xs-340px:text-white max-md:text-[10px]"
+						>
 							For CPA firms
 						</Button>
 					</Link>

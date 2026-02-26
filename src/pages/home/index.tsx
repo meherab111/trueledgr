@@ -1,4 +1,3 @@
-import { Helmet } from 'react-helmet';
 import TrustedOffshore from './components/TrustedOffshore.tsx';
 import StrugglingWith from './components/StrugglingWith.tsx';
 import WhatWeDo from './components/WhatWeDo.tsx';
@@ -18,25 +17,6 @@ import FreeCallCtaSection from '../../components/shared/sections/home/FreeCallCt
 const Home = () => {
 	return (
 		<>
-			<Helmet>
-				<title>Trueledgr: USA Outsourced Bookkeeping & Accounting Services.</title>
-				<meta
-					name="description"
-					content="Streamline your finances with Trueledgr's
-					Outsourced Bookkeeping Services, perfect for
-					startups and small to mid-sized businesses across
-					industries in the USA."
-				/>
-				<meta
-					name="keywords"
-					content="bookkeeping services, outsourced bookkeeping,
-					business bookkeeping services, outsourced
-					bookkeeping services, accounting and bookkeeping
-					services, online bookkeeping services, best online
-					bookkeeping services, bookkeeping solutions for
-					business"
-				/>
-			</Helmet>
 			<TrustedOffshore />
 			<TrustedByHome />
 			<StrugglingWith />

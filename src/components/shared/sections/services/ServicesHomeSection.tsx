@@ -26,7 +26,7 @@ const ServicesHomeSection: React.FC<ServicesHomeSectionProps> = ({
 	const starArr = Array(5).fill(null);
 
 	return (
-		<section className="w-full h-auto min-h-[560px] md:min-h-[773px] bg-[url(/images/services/bookkeeping/leading-services/banner-bg-mobile.png)] sm:bg-[url(/images/services/bookkeeping/leading-services/banner-bg.png)] bg-no-repeat bg-cover bg-center z-[1] max-2xl:px-[20px] max-2xl:pb-[20px]">
+		<section className="w-full h-auto min-h-[560px] md:min-h-[773px] bg-[url(/images/services/bookkeeping/leading-services/banner-bg-mobile.png)] sm:bg-[url(/images/services/bookkeeping/leading-services/banner-bg.png)] bg-no-repeat bg-cover bg-center z-[1] max-2xl:px-[20px] max-2xl:pb-[20px] pt-[48px] md:pt-[54px]">
 			<div className="custom-container mx-auto grid grid-cols-1 xl:grid-cols-[1.5fr_1fr] items-center justify-between pt-[20px] xl:pt-[134px]">
 				<div className="block xl:hidden">{imgElement2}</div>
 				<div className="rounded-sm md:rounded-lg text-left bg-white mx-auto px-[18px] md:px-[46px] pt-[12px] pb-[26px] md:pt-[38px] md:pb-[42px] w-full max-w-[390px] md:max-w-[690px] 2xl:max-w-[800px]">

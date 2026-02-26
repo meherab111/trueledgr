@@ -13,7 +13,7 @@ const LaunchpadHomeSection: React.FC<LaunchpadHomeSectionProps> = ({ title, para
 	const starArr = Array(5).fill(null);
 
 	return (
-		<section className="relative h-auto md:min-h-[750px] 2xl:h-[773px] bg-[url(/images/home/trusted-offshore/banner-bg-mobile.png)] md:bg-[url(/images/launchpad/startups/startups-home/banner-bg.png)] bg-no-repeat bg-cover bg-center z-[1] max-2xl:px-[20px] max-2xl:pb-[20px]">
+		<section className="relative h-auto md:min-h-[750px] 2xl:h-[773px] bg-[url(/images/home/trusted-offshore/banner-bg-mobile.png)] md:bg-[url(/images/launchpad/startups/startups-home/banner-bg.png)] bg-no-repeat bg-cover bg-center z-[1] max-2xl:px-[20px] max-2xl:pb-[20px] pt-[48px] md:pt-[54px]">
 			<div className="custom-container mx-auto grid grid-cols-1 xl:grid-cols-[1.1fr_1fr] items-center justify-between md:gap-0 pt-0 lg:pt-[20px] xl:pt-[74px]">
 				<div className="md:flex xl:block flex-col md:text-center xl:text-left items-center">
 					<p className="subtitle text-[12px] xs:text-[14px] md:text-[20px] 2xl:text-[22px] text-white font-montserrat font-semibold mt-[20px] md:mt-[30px] mb-[6px] xs:mb-[10px]">
