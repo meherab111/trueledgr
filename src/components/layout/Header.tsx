@@ -48,7 +48,6 @@ const Header = () => {
 	return (
 		<header className="fixed top-0 bg-white w-full h-[69px] md:h-[84px] px-[4px] xs:px-[18px] md:px-[32px] xl:px-[78px] py-[16px] md:py-[18px] z-[100]">
 			<nav className="flex items-center justify-between">
-				{/* Burger Icon */}
 				<div className="flex items-center">
 					<button
 						onClick={() => setIsMenuOpen(true)}
@@ -56,7 +55,6 @@ const Header = () => {
 					>
 						<img src="/images/header/burger-menu.png" alt="Burger Icon" className="w-[38px] h-[38px]" />
 					</button>
-					{/* Logo */}
 					<Link to="/">
 						<img
 							src="/images/logos/logo-blue.png"
@@ -152,7 +150,6 @@ const Header = () => {
 				)}
 			>
 				<div className="flex flex-col justify-center space-y-[16px] md:space-y-[22px] font-primary mr-[20px] md:mr-[40px] mt-[20px]">
-					{/* Close Button */}
 					<button
 						onClick={() => setIsMenuOpen(false)}
 						className="cursor-pointer text-right text-red-600 text-[36px]"
